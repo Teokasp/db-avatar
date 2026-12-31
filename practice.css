@@ -1,0 +1,12 @@
+.trial{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:22px}
+.trial>*{min-width:0;overflow-wrap:anywhere}
+.trialbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.trial p{margin:10px 0 16px;line-height:1.55;color:var(--ink-2);white-space:pre-line}
+.trial article{margin:12px 0}.trial h3{margin:10px 0}
+.trial label{display:block;font-weight:600;font-size:13px;margin:14px 0}
+.trial :is(select,input,textarea){display:block;width:100%;margin-top:7px;border-radius:10px;padding:12px;background:var(--bg);color:inherit;border:1px solid var(--line);font:400 15px/1.45 system-ui}
+.trial textarea{min-height:96px;resize:vertical}
+.trial button,.trialbar button{background:var(--accent);color:white;padding:11px 16px;border:0;border-radius:18px;font-weight:600;cursor:pointer}
+.trialbar button{background:var(--accent-soft);color:var(--ink)}
+#v-manager iframe{width:100%;height:calc(100dvh - 180px);min-height:440px;border:0;border-radius:18px;background:white}
+@media(max-width:850px){.trial{grid-template-columns:1fr}}
